@@ -1,5 +1,5 @@
 /**
- * This file is used to override the default Next.js document,
+ * This file is Pd to override the default Next.js document,
  * which is used to modify the initial HTML and body tags that
  * are rendered by the application.
  */

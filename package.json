@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@tanstack/react-query": "^5.66.9",
+    "next": "^15.2.0"
+  },
+  "devDependencies": {
+    "@tanstack/eslint-plugin-query": "^5.66.1"
+  }
+}
+
